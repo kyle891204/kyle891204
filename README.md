@@ -59,7 +59,7 @@
       <tr>
         <td align="left"><b>2026.09 - Present</b></td>
         <td align="left">UMC 11th</td>
-        <td align="left">Product Engineering: Mobile</td>
+        <td align="left">Product Engineering: Mobile, 한양대학교 ERICA 부회장</td>
       </tr>
       <tr>
         <td align="left"><b>2026.06 - 2026.09</b></td>
